@@ -577,4 +577,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/drblack001/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/drblack001/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
